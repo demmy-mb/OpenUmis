@@ -1,6 +1,6 @@
 # 01 – Architecture
 
-**Course:** BU-SEN 209  
+**Course:** BU-COS 209  
 **Assignment:** Second Assignment – Architectural Layers and Steps  
 **Member:** Member One  
 **Product:** Open UMIS
